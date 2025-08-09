@@ -1,0 +1,6 @@
+streamlit
+feedparser
+requests
+google-generativeai
+transformers
+torch
